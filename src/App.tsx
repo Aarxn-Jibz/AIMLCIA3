@@ -225,14 +225,14 @@ export default function App() {
       <div className="w-full bg-white border-b border-gray-200">
         <nav className="max-w-[1600px] mx-auto py-4 px-6 flex items-center gap-2">
           <span className="material-icons-round text-3xl text-yellow-600">auto_stories</span>
-          <span className="text-xl font-bold tracking-tight text-gray-900">LUMINA</span>
+          <span className="text-xl font-bold tracking-tight text-gray-900">AIML CIA 3 Component 1</span>
         </nav>
       </div>
 
       {/* Hero & Search */}
       <header className="px-6 text-center max-w-4xl mx-auto my-12">
         <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-8 text-gray-900">
-          Find your next <span className="text-yellow-600 italic font-serif">obsession</span>.
+          A recommendation system for <span className="text-yellow-600 italic font-serif">books</span>.
         </h1>
         
         <div className="relative max-w-xl mx-auto z-40">
